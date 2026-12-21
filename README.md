@@ -1,5 +1,7 @@
 # Optimal one-round consensus for three processes through stochastic channels
 
+The paper: [main.pdf](paper/main.pdf)
+
 Yitzchak Shmalo, Einstein Institute of Mathematics, The Hebrew University of Jerusalem.
 
 Code, outputs and paper source for the paper of the same title. Three synchronous processes exchange one round of
